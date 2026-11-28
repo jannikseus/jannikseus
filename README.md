@@ -17,16 +17,15 @@ Cloud-native infrastructure · automation
 ## `~/stack`
 
 <div align="center">
-<a href="https://skillicons.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,typescript,java,svelte,fastapi,docker,kubernetes,argo&theme=dark">
-    <img src="https://skillicons.dev/icons?i=python,typescript,java,svelte,fastapi,docker,kubernetes,argo&theme=light" alt="Python, TypeScript, Java, Svelte, FastAPI, Docker, Kubernetes, ArgoCD">
-  </picture>
-</a>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,ts,java,svelte,fastapi,docker,kubernetes,opencv&perline=8" alt="Languages, frameworks and infrastructure">
+    <br/>
+    <img src="https://skillicons.dev/icons?i=arch,pycharm,vscode,bun,supabase,sublime&perline=6" alt="Development tools and environment">
+  </a>
 </div>
 
 <p align="center">
-  <sub>OpenCV · NumPy · pandas · ClearML · LangGraph · SQLModel · FluxCD · Apache Iceberg · Grafana · Kibana</sub>
+  <sub>NumPy · pandas · ClearML · ArgoCD · FluxCD · SQLModel · Apache Iceberg · Grafana</sub>
 </p>
 
 ---
